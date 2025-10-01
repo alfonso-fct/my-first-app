@@ -1,0 +1,19 @@
+<hr>
+
+<div class='UserList'>
+    <ul>
+        @for (user of userList; track user) {
+            <li>{{userList}}</li>
+        } @empty {
+            <p>No hay usuarios</p>
+        }
+    </ul>
+
+    <div class="AddUser">
+        <p>Add a new user: 
+        <input [(ngModel)]="newUser" type="text" placeholder="Username">
+        <button (click)="addNewUser()">Add</button>
+        </p>
+
+    </div>
+</div>
