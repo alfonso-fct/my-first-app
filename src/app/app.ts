@@ -8,5 +8,6 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('my-fist-app');
+  nombreProyecto = 'Mi primera App Angularrrr';
+  descripcion = 'Esto es una decripción de mi proyecto';
 }
