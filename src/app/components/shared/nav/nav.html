@@ -53,12 +53,15 @@
       </form>
       <div>
         <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            @if (!userLoginOn) {
         <li class="nav-item">
-          <button *ngIf="!userLoginOn" class="btn btn-outline-success" aria-current="page" href="#">Iniciar Sesión</button>
+          <button class="btn btn-outline-success" aria-current="page" href="#">Iniciar Sesión</button>
         </li>
+            } @else {
         <li class="nav-item">
-          <button *ngIf="userLoginOn" class="btn btn-outline-success" aria-current="page" href="#">Cerrar Sesión</button>
+          <button class="btn btn-outline-success" aria-current="page" href="#">Cerrar Sesión</button>
         </li>
+            }
       </ul>
       </div>
     </div>

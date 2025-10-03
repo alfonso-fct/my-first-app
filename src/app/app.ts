@@ -3,11 +3,9 @@ import { RouterOutlet } from '@angular/router';
 import { Header } from "./components/shared/header/header";
 import { Footer } from "./components/shared/footer/footer";
 import { Dashboard } from "./components/pages/dashboard/dashboard";
-import { Nav } from "./components/shared/nav/nav";
-
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, Header, Footer, Dashboard, Nav],
+  imports: [RouterOutlet, Header, Footer, Dashboard],
   templateUrl: './app.html',
   styleUrl: './app.css',
 })
