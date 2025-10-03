@@ -1,2 +1,6 @@
 <app-nav></app-nav>
-<p>Usuario no encontrado.</p> 
+@if (!userLogged){
+    <p>Usuario no logueado.</p> 
+} @else {
+    <p>Usuario logueado.</p>
+}

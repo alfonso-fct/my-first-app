@@ -9,4 +9,6 @@ import { Nav } from "../../shared/nav/nav";
 })
 export class Dashboard {
 
+  userLogged:boolean = false
+
 }

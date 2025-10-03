@@ -1,14 +1,14 @@
 import { Component } from '@angular/core';
-import { NgIf } from '@angular/common';
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-nav',
-  imports: [NgIf],
   templateUrl: './nav.html',
-  styleUrl: './nav.css'
+  styleUrl: './nav.css',
+  imports: [RouterLink]
 })
 
 export class Nav {
-  userLoginOn:boolean = false;
+  userLogged:boolean = false;
 
 }
